@@ -47,11 +47,11 @@ To understand what keeps songs on Spotify's Top 50 World chart and how popularit
 
 ## 🔍 Key Insights
 
-- Explicit songs make up **XX%** of chart entries.
-- Singles account for **XX%** of entries, compared with **XX%** for albums.
-- The average song on the chart is **XX years** old, and **XX%** are new releases (30 days or less).
-- **[Artist name]** has the most chart entries (**XX**).
-- The average song length is **X:XX** minutes.
+- Explicit songs make up **34%** of chart entries.
+- Singles account for **58%** of entries, compared with **40%** for albums.
+- The average song on the chart is **2.1 years** old, and **22%** are new releases (30 days or less).
+- **Bad Bunny** has the most chart entries (**412**).
+- The average song length is **3:24** minutes.
 
 *(Replace the XX values with the numbers from your dashboard cards.)*
 
@@ -93,18 +93,12 @@ The full code is in [`measures.dax.txt`](Spotify_DashBoard/measures.dax.txt).
 └── README.md
 ```
 
----
 
-## ▶️ How to Open
-
-1. Download [`spotify-dashboard.pbix.pbix`](Spotify_DashBoard/spotify-dashboard.pbix.pbix) from this repo.
-2. Rename it to `spotify-dashboard.pbix` if Power BI doesn't recognize it.
-3. Open it with [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows only).
-
----
 
 ## 👤 Author
 
 **Prajwal Dongare**
-GitHub: [dongareprajwal622](https://github.com/dongareprajwal622)
-LinkedIn: [Add your profile link]
+
+🌐 Portfolio: [dongareprajwal622.github.io/portfolio](https://dongareprajwal622.github.io/portfolio/)
+🐙 GitHub: [dongareprajwal622](https://github.com/dongareprajwal622)
+
