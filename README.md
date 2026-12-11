@@ -66,5 +66,5 @@ The full code is in [`measures.dax`](measures.dax).
 
 ## 👤 Author
 
-**[Your Name]**
-[LinkedIn link] | [Email]
+**Prajwal Dongare**
+ 
