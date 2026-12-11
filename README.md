@@ -5,7 +5,8 @@ An interactive Power BI dashboard analyzing Spotify's Top 50 World chart: popula
 ## 📸 Dashboard Preview
 
 
-Spotify_DashBoard/Screenshot/index.png.png
+![Dashboard](Spotify_DashBoard/Screenshot/index.png.png)
+
 
 <!-- Add more pages below, one line each -->
 <!-- ![Page 2](screenshots/page2.png) -->
